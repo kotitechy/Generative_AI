@@ -13,8 +13,8 @@ The system works as follows:
 5. **Refinement:** A language model (LLM) processes the retrieved chunks to generate coherent, contextual answers.
 6. **Frontend:** Streamlit-based UI allows users to interact with the assistant in real time.
 
-![RAG Workflow](rag_workflow.png)
-![Frontend Screenshot](streamlit_ui.png)
+![RAG Workflow](rag_workflow.jpg)
+![Frontend Screenshot](Streamlit_UI.png)
 
 ---
 
